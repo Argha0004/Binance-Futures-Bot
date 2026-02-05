@@ -1,0 +1,32 @@
+2026-02-05 09:20:18,080 | INFO | test | Logger working
+2026-02-05 09:23:37,429 | INFO | BinanceFuturesClient | Binance Futures client initialized
+2026-02-05 09:23:47,508 | ERROR | BinanceFuturesClient | Ping failed: HTTPSConnectionPool(host='testnet.binancefuture.com', port=443): Max retries exceeded with url: /v1/ping (Caused by NameResolutionError("HTTPSConnection(host='testnet.binancefuture.com', port=443): Failed to resolve 'testnet.binancefuture.com' ([Errno 11002] getaddrinfo failed)"))
+2026-02-05 09:32:56,474 | INFO | BinanceFuturesClient | Binance Futures client initialized
+2026-02-05 09:33:03,564 | INFO | BinanceFuturesClient | Ping successful
+2026-02-05 09:43:02,340 | INFO | BinanceFuturesClient | Binance Futures client initialized
+2026-02-05 09:43:02,342 | INFO | OrderService | Placing MARKET order | Symbol=BTCUSDT, Side=BUY, Quantity=0.001
+2026-02-05 09:43:03,049 | ERROR | OrderService | Failed to place MARKET order: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-05 09:45:19,651 | INFO | BinanceFuturesClient | Binance Futures client initialized
+2026-02-05 09:45:19,653 | INFO | OrderService | Placing MARKET order | Symbol=BTCUSDT, Side=BUY, Quantity=0.001
+2026-02-05 09:45:20,485 | ERROR | OrderService | Failed to place MARKET order: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-05 11:05:39,305 | INFO | BinanceFuturesClient | Binance Futures client initialized
+2026-02-05 11:05:39,307 | INFO | OrderService | Placing MARKET order | Symbol=BTCUSDT, Side=BUY, Qty=0.001
+2026-02-05 11:18:25,803 | INFO | OrderService | DRY-RUN mode enabled: orders will be simulated
+2026-02-05 11:34:33,695 | INFO | OrderService | DRY-RUN mode enabled: orders will be simulated
+2026-02-05 11:34:33,695 | INFO | OrderService | Placing MARKET order | Symbol=BTCUSDT, Side=BUY, Qty=0.001
+2026-02-05 11:34:33,695 | INFO | OrderService | DRY-RUN MARKET order executed | OrderId=1770271473695
+2026-02-05 11:34:50,619 | INFO | OrderService | DRY-RUN mode enabled: orders will be simulated
+2026-02-05 11:34:50,620 | INFO | OrderService | Placing LIMIT order | Symbol=BTCUSDT, Side=BUY, Qty=0.001, Price=65000
+2026-02-05 11:34:50,620 | INFO | OrderService | DRY-RUN LIMIT order executed | OrderId=1770271490620
+2026-02-05 11:36:16,620 | INFO | OrderService | DRY-RUN mode enabled: orders will be simulated
+2026-02-05 11:36:16,620 | INFO | OrderService | Placing MARKET order | Symbol=BTCUSDT, Side=BUY, Qty=0.001
+2026-02-05 11:36:16,620 | INFO | OrderService | DRY-RUN MARKET order executed | OrderId=1770271576620
+2026-02-05 11:36:23,333 | INFO | OrderService | DRY-RUN mode enabled: orders will be simulated
+2026-02-05 11:36:23,333 | INFO | OrderService | Placing LIMIT order | Symbol=BTCUSDT, Side=BUY, Qty=0.001, Price=65000.0
+2026-02-05 11:36:23,333 | INFO | OrderService | DRY-RUN LIMIT order executed | OrderId=1770271583333
+2026-02-05 11:38:43,399 | INFO | OrderService | DRY-RUN mode enabled: orders will be simulated
+2026-02-05 11:38:43,399 | INFO | OrderService | Placing MARKET order | Symbol=BTCUSDT, Side=BUY, Qty=0.001
+2026-02-05 11:38:43,399 | INFO | OrderService | DRY-RUN MARKET order executed | OrderId=1770271723399
+2026-02-05 11:38:44,044 | INFO | OrderService | DRY-RUN mode enabled: orders will be simulated
+2026-02-05 11:38:44,045 | INFO | OrderService | Placing LIMIT order | Symbol=BTCUSDT, Side=BUY, Qty=0.001, Price=65000.0
+2026-02-05 11:38:44,045 | INFO | OrderService | DRY-RUN LIMIT order executed | OrderId=1770271724045
